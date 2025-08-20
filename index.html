@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guia Interativo do Plano de Negócio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="antialiased">
+    <header class="bg-white/80 backdrop-blur-lg shadow-sm sticky top-0 z-50">
+      <nav
+        class="container mx-auto px-6 py-3 flex justify-between items-center"
+      >
+        <div class="text-xl font-bold text-teal-600">Guia do Empreendedor</div>
+        <div class="hidden md:flex space-x-6">
+          <a
+            href="#o-que-e"
+            class="text-gray-600 hover:text-teal-600 transition"
+            >O que é?</a
+          >
+          <a
+            href="#estrutura"
+            class="text-gray-600 hover:text-teal-600 transition"
+            >Estrutura</a
+          >
+          <a
+            href="#utilidades"
+            class="text-gray-600 hover:text-teal-600 transition"
+            >Utilidades</a
+          >
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero" class="py-20 md:py-32 bg-white">
+        <div class="container mx-auto text-center px-6">
+          <h1
+            class="text-4xl md:text-6xl font-bold text-gray-800 leading-tight"
+          >
+            Construa o Mapa do Seu Negócio
+          </h1>
+          <p class="mt-4 text-lg md:text-xl text-gray-600 max-w-3xl mx-auto">
+            Um plano de negócio é a ferramenta que transforma sua ideia em um
+            projeto concreto, guiando seus passos para o sucesso.
+          </p>
+          <a
+            href="#o-que-e"
+            class="mt-8 inline-block bg-teal-500 text-white font-bold py-3 px-8 rounded-lg shadow-lg hover:bg-teal-600 transition transform hover:scale-105"
+          >
+            Comece a Explorar
+          </a>
+        </div>
+      </section>
+
+      <section id="o-que-e" class="py-16 md:py-24">
+        <div class="container mx-auto px-6">
+          <div class="text-center mb-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800">
+              O que é um Plano de Negócio?
+            </h2>
+            <p class="mt-3 text-gray-600 max-w-2xl mx-auto">
+              É o seu mapa de percurso. Um documento que descreve seus objetivos
+              e os passos necessários para alcançá-los, diminuindo riscos e
+              incertezas.
+            </p>
+          </div>
+          <div
+            class="max-w-4xl mx-auto bg-white p-8 rounded-xl shadow-lg border border-gray-200"
+          >
+            <p class="text-center text-gray-700 leading-relaxed">
+              Imagine construir uma casa sem uma planta ou fazer uma longa
+              viagem sem um mapa. As chances de algo dar errado são enormes.
+              Para um empreendedor, o plano de negócio funciona exatamente como
+              esse guia: ele permite testar a viabilidade da sua ideia no papel,
+              antes de investir tempo e dinheiro no mercado. É a ferramenta que
+              organiza suas ideias, define suas estratégias e prova que seu
+              projeto é sólido.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="estrutura" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-6">
+          <div class="text-center mb-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800">
+              A Estrutura Essencial
+            </h2>
+            <p class="mt-3 text-gray-600 max-w-2xl mx-auto">
+              Navegue pelas seções para descobrir os pilares de um plano de
+              negócio bem-sucedido.
+            </p>
+          </div>
+
+          <div>
+            <div class="mb-8 border-b border-gray-200">
+              <ul
+                class="flex flex-wrap -mb-px text-sm font-medium text-center"
+                id="myTab"
+                role="tablist"
+              >
+                <li class="mr-2" role="presentation">
+                  <button
+                    class="inline-block p-4 border-b-2 rounded-t-lg tab-active"
+                    id="sumario-tab"
+                    type="button"
+                    role="tab"
+                    aria-controls="sumario"
+                    aria-selected="true"
+                  >
+                    Sumário Executivo
+                  </button>
+                </li>
+                <li class="mr-2" role="presentation">
+                  <button
+                    class="inline-block p-4 border-b-2 border-transparent rounded-t-lg hover:text-gray-600 hover:border-gray-300"
+                    id="mercado-tab"
+                    type="button"
+                    role="tab"
+                    aria-controls="mercado"
+                    aria-selected="false"
+                  >
+                    Análise de Mercado
+                  </button>
+                </li>
+                <li class="mr-2" role="presentation">
+                  <button
+                    class="inline-block p-4 border-b-2 border-transparent rounded-t-lg hover:text-gray-600 hover:border-gray-300"
+                    id="marketing-tab"
+                    type="button"
+                    role="tab"
+                    aria-controls="marketing"
+                    aria-selected="false"
+                  >
+                    Plano de Marketing
+                  </button>
+                </li>
+                <li class="mr-2" role="presentation">
+                  <button
+                    class="inline-block p-4 border-b-2 border-transparent rounded-t-lg hover:text-gray-600 hover:border-gray-300"
+                    id="operacional-tab"
+                    type="button"
+                    role="tab"
+                    aria-controls="operacional"
+                    aria-selected="false"
+                  >
+                    Plano Operacional
+                  </button>
+                </li>
+                <li class="mr-2" role="presentation">
+                  <button
+                    class="inline-block p-4 border-b-2 border-transparent rounded-t-lg hover:text-gray-600 hover:border-gray-300"
+                    id="financeiro-tab"
+                    type="button"
+                    role="tab"
+                    aria-controls="financeiro"
+                    aria-selected="false"
+                  >
+                    Plano Financeiro
+                  </button>
+                </li>
+                <li role="presentation">
+                  <button
+                    class="inline-block p-4 border-b-2 border-transparent rounded-t-lg hover:text-gray-600 hover:border-gray-300"
+                    id="estrategica-tab"
+                    type="button"
+                    role="tab"
+                    aria-controls="estrategica"
+                    aria-selected="false"
+                  >
+                    Análise Estratégica
+                  </button>
+                </li>
+              </ul>
+            </div>
+            <div id="myTabContent">
+              <div
+                class="p-4 rounded-lg bg-gray-50"
+                id="sumario"
+                role="tabpanel"
+                aria-labelledby="sumario-tab"
+              >
+                <h3 class="text-xl font-semibold text-gray-800 mb-3">
+                  📄 Sumário Executivo: A Primeira Impressão
+                </h3>
+                <p class="text-gray-600 leading-relaxed">
+                  É o resumo do seu plano, a porta de entrada. Embora seja a
+                  primeira seção,
+                  <span class="font-semibold text-teal-600"
+                    >é a última a ser escrita</span
+                  >. Deve ser claro, conciso e cativante, apresentando os pontos
+                  mais importantes do seu negócio: a ideia, a missão, os dados
+                  dos sócios, o mercado e o investimento necessário.
+                </p>
+              </div>
+              <div
+                class="hidden p-4 rounded-lg bg-gray-50"
+                id="mercado"
+                role="tabpanel"
+                aria-labelledby="mercado-tab"
+              >
+                <h3 class="text-xl font-semibold text-gray-800 mb-3">
+                  🌍 Análise de Mercado: Onde Você Está Pisando
+                </h3>
+                <p class="text-gray-600 leading-relaxed mb-4">
+                  Esta seção investiga o cenário do seu negócio. É fundamental
+                  entender a fundo três pilares:
+                </p>
+                <div class="grid md:grid-cols-3 gap-4 text-center">
+                  <div class="bg-white p-4 rounded-lg border">
+                    <h4 class="font-semibold">Clientes</h4>
+                    <p class="text-sm">
+                      Quem são? O que desejam? Por que comprariam de você?
+                    </p>
+                  </div>
+                  <div class="bg-white p-4 rounded-lg border">
+                    <h4 class="font-semibold">Concorrentes</h4>
+                    <p class="text-sm">
+                      Quem são? Quais seus pontos fortes e fracos?
+                    </p>
+                  </div>
+                  <div class="bg-white p-4 rounded-lg border">
+                    <h4 class="font-semibold">Fornecedores</h4>
+                    <p class="text-sm">
+                      Quem fornecerá seus insumos? Preços, prazos e qualidade.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="hidden p-4 rounded-lg bg-gray-50"
+                id="marketing"
+                role="tabpanel"
+                aria-labelledby="marketing-tab"
+              >
+                <h3 class="text-xl font-semibold text-gray-800 mb-3">
+                  📢 Plano de Marketing: Como o Mundo Saberá de Você
+                </h3>
+                <p class="text-gray-600 leading-relaxed mb-4">
+                  Aqui você define como vai atrair e reter clientes. A
+                  estratégia é baseada nos 4 Ps do Marketing:
+                </p>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                  <div class="bg-white p-4 rounded-lg border">
+                    <h4 class="font-semibold">Produto</h4>
+                    <p class="text-sm">
+                      Descreva o que você oferece, seus diferenciais e
+                      benefícios.
+                    </p>
+                  </div>
+                  <div class="bg-white p-4 rounded-lg border">
+                    <h4 class="font-semibold">Preço</h4>
+                    <p class="text-sm">
+                      Defina o valor do seu produto/serviço e sua estratégia de
+                      precificação.
+                    </p>
+                  </div>
+                  <div class="bg-white p-4 rounded-lg border">
+                    <h4 class="font-semibold">Promoção</h4>
+                    <p class="text-sm">
+                      Como você vai divulgar sua marca e atrair clientes? (redes
+                      sociais, anúncios, etc.).
+                    </p>
+                  </div>
+                  <div class="bg-white p-4 rounded-lg border">
+                    <h4 class="font-semibold">Ponto</h4>
+                    <p class="text-sm">
+                      Onde seu negócio estará localizado e como o cliente terá
+                      acesso a ele.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="hidden p-4 rounded-lg bg-gray-50"
+                id="operacional"
+                role="tabpanel"
+                aria-labelledby="operacional-tab"
+              >
+                <h3 class="text-xl font-semibold text-gray-800 mb-3">
+                  ⚙️ Plano Operacional: O Dia a Dia da Empresa
+                </h3>
+                <p class="text-gray-600 leading-relaxed">
+                  Descreve como sua empresa irá funcionar. Detalha o arranjo
+                  físico (layout), a capacidade de produção ou atendimento, os
+                  processos chave do negócio e a equipe necessária para que tudo
+                  aconteça.
+                </p>
+              </div>
+              <div
+                class="hidden p-4 rounded-lg bg-gray-50"
+                id="financeiro"
+                role="tabpanel"
+                aria-labelledby="financeiro-tab"
+              >
+                <h3 class="text-xl font-semibold text-gray-800 mb-3">
+                  💰 Plano Financeiro: A Prova da Viabilidade
+                </h3>
+                <p class="text-gray-600 leading-relaxed mb-4">
+                  Esta é a seção que traduz todo o seu planejamento em números.
+                  É aqui que você prova que sua ideia é financeiramente
+                  sustentável.
+                </p>
+                <div class="md:flex md:items-center">
+                  <div class="md:w-1/2">
+                    <div class="chart-container">
+                      <canvas id="investmentChart"></canvas>
+                    </div>
+                  </div>
+                  <div class="md:w-1/2 mt-6 md:mt-0 md:pl-8">
+                    <h4 class="font-semibold text-lg mb-2">
+                      Principais Componentes:
+                    </h4>
+                    <ul class="list-disc list-inside space-y-2 text-gray-600">
+                      <li>
+                        <span class="font-semibold">Investimento Total:</span> O
+                        montante necessário para começar.
+                      </li>
+                      <li>
+                        <span class="font-semibold"
+                          >Estimativa de Faturamento:</span
+                        >
+                        Quanto você espera vender.
+                      </li>
+                      <li>
+                        <span class="font-semibold"
+                          >Custos Fixos e Variáveis:</span
+                        >
+                        Quanto custa para operar.
+                      </li>
+                      <li>
+                        <span class="font-semibold">Indicadores Chave:</span>
+                        Ponto de equilíbrio, lucratividade e retorno do
+                        investimento.
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="hidden p-4 rounded-lg bg-gray-50"
+                id="estrategica"
+                role="tabpanel"
+                aria-labelledby="estrategica-tab"
+              >
+                <h3 class="text-xl font-semibold text-gray-800 mb-3">
+                  🎯 Análise Estratégica: Visão 360° do Negócio
+                </h3>
+                <p class="text-gray-600 leading-relaxed mb-4">
+                  A Matriz F.O.F.A. (ou SWOT) é uma ferramenta poderosa para
+                  analisar os ambientes interno e externo da sua empresa,
+                  preparando-a para desafios e oportunidades.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  <div
+                    class="bg-green-100 p-4 rounded-lg border border-green-200"
+                  >
+                    <h4 class="font-bold text-green-800">Forças (Interno)</h4>
+                    <p class="text-sm text-green-700">
+                      Vantagens competitivas que sua empresa possui. Ex:
+                      Atendimento personalizado, produto inovador.
+                    </p>
+                  </div>
+                  <div
+                    class="bg-blue-100 p-4 rounded-lg border border-blue-200"
+                  >
+                    <h4 class="font-bold text-blue-800">
+                      Oportunidades (Externo)
+                    </h4>
+                    <p class="text-sm text-blue-700">
+                      Fatores externos que podem beneficiar seu negócio. Ex:
+                      Crescimento do mercado, novas tecnologias.
+                    </p>
+                  </div>
+                  <div
+                    class="bg-yellow-100 p-4 rounded-lg border border-yellow-200"
+                  >
+                    <h4 class="font-bold text-yellow-800">
+                      Fraquezas (Interno)
+                    </h4>
+                    <p class="text-sm text-yellow-700">
+                      Pontos que colocam sua empresa em desvantagem. Ex: Falta
+                      de capital, marca desconhecida.
+                    </p>
+                  </div>
+                  <div class="bg-red-100 p-4 rounded-lg border border-red-200">
+                    <h4 class="font-bold text-red-800">Ameaças (Externo)</h4>
+                    <p class="text-sm text-red-700">
+                      Fatores externos que podem prejudicar seu negócio. Ex:
+                      Novos concorrentes, crise econômica.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="utilidades" class="py-16 md:py-24">
+        <div class="container mx-auto px-6">
+          <div class="text-center mb-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800">
+              Principais Utilidades do Plano
+            </h2>
+            <p class="mt-3 text-gray-600 max-w-2xl mx-auto">
+              Um bom plano de negócio é uma ferramenta multifuncional para o
+              sucesso.
+            </p>
+          </div>
+          <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div
+              class="bg-white p-6 rounded-lg shadow-md border border-gray-100"
+            >
+              <h3 class="font-semibold text-lg mb-2">🧭 Guia para Gestão</h3>
+              <p class="text-gray-600 text-sm">
+                Serve como um roteiro para a tomada de decisões diárias,
+                mantendo a empresa no rumo certo para alcançar seus objetivos.
+              </p>
+            </div>
+            <div
+              class="bg-white p-6 rounded-lg shadow-md border border-gray-100"
+            >
+              <h3 class="font-semibold text-lg mb-2">
+                💰 Ferramenta de Captação
+              </h3>
+              <p class="text-gray-600 text-sm">
+                É o documento essencial para apresentar a investidores, sócios e
+                bancos ao buscar recursos financeiros.
+              </p>
+            </div>
+            <div
+              class="bg-white p-6 rounded-lg shadow-md border border-gray-100"
+            >
+              <h3 class="font-semibold text-lg mb-2">
+                🤝 Comunicação e Alinhamento
+              </h3>
+              <p class="text-gray-600 text-sm">
+                Divulga a visão e as estratégias do negócio para toda a equipe e
+                parceiros, garantindo que todos trabalhem na mesma direção.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-gray-800 text-white py-8">
+      <div class="container mx-auto text-center px-6">
+        <p class="mb-2">
+          "Empreender é sempre um risco, mas empreender sem planejamento é um
+          risco que pode ser evitado."
+        </p>
+        <p class="text-sm text-gray-400">
+          &copy; 2024 Guia do Empreendedor. Conteúdo adaptado do material do
+          SEBRAE e de Idalberto Chiavenato.
+        </p>
+        <p class="text-sm text-gray-400">
+          © Desenvolvido por Gabriel de Peder e João Vitor Antoniel
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
